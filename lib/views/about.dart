@@ -67,6 +67,14 @@ class AboutView extends StatelessWidget {
           },
           trailing: const Icon(Icons.launch),
         ),
+        ListItem(
+          title: const Text('Cherry Studio'),
+          subtitle: Text(appLocalizations.goDownload),
+          onTap: () {
+            globalState.openUrl(cherryStudioUrl);
+          },
+          trailing: const Icon(Icons.launch),
+        ),
       ],
     );
   }
