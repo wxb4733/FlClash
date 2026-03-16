@@ -55,6 +55,7 @@ const clashConfigKey = 'clash_config';
 const configKey = 'config';
 const double dialogCommonWidth = 300;
 const repository = 'chen08209/FlClash';
+const cherryStudioUrl = 'https://github.com/CherryHQ/cherry-studio/releases';
 const defaultExternalController = '127.0.0.1:9090';
 const maxMobileWidth = 600;
 const maxLaptopWidth = 840;
